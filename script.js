@@ -2,7 +2,7 @@ let currentCategory = "美食";
 
 // 初始化 LIFF
 liff.init({
-    liffId: "在此填入你的LIFF_ID" // 重要：請換成你在 LINE Developers 拿到的 ID
+    liffId: "在此填入你的2009529972-u5tTE1yf" // 重要：請換成你在 LINE Developers 拿到的 ID
 }).then(() => {
     console.log("LIFF 初始化成功");
 }).catch((err) => {
