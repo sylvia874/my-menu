@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>LINE 分類選單</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="liff-container">
+        <div class="tabs">
+            <div class="tab active" onclick="switchTab('美食', this)">美食</div>
+            <div class="tab" onclick="switchTab('服飾', this)">服飾</div>
+            <div class="tab" onclick="switchTab('居家', this)">居家</div>
+            <div class="tab" onclick="switchTab('育兒', this)">育兒</div>
+        </div>
+
+        <div class="content-area">
+            <h2 id="current-title">美食專區</h2>
+            <div class="button-group">
+                <div class="action-btn promo" onclick="sendMsg('限時優惠')">🔥 <span id="category-label">美食</span>限時優惠</div>
+                <div class="action-btn web" onclick="openWeb()">🌐 前往官網</div>
+                <div class="action-btn service" onclick="sendMsg('客服中心')">👤 會員 / 客服</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

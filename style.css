@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Microsoft JhengHei", sans-serif;
+    background-color: #f0f2f5;
+}
+
+.liff-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* 上方 4 個分頁 */
+.tabs {
+    display: flex;
+    background-color: #333;
+}
+
+.tab {
+    flex: 1;
+    padding: 15px 5px;
+    text-align: center;
+    color: #ccc;
+    font-size: 14px;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+}
+
+.tab.active {
+    color: #fff;
+    background-color: #444;
+    border-bottom: 3px solid #06C755; /* LINE 綠色 */
+    font-weight: bold;
+}
+
+/* 下方內容與按鈕 */
+.content-area {
+    padding: 20px;
+    text-align: center;
+}
+
+#current-title {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.action-btn {
+    padding: 20px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.1s;
+}
+
+.action-btn:active {
+    transform: scale(0.98);
+}
+
+.promo { background-color: #FFD700; color: #000; } /* 金色 */
+.web { background-color: #007bff; color: #fff; }   /* 藍色 */
+.service { background-color: #28a745; color: #fff; } /* 綠色 */
